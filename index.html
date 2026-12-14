@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reshma Merin Thomas | Software Engineer</title>
+<meta name="description" content="Portfolio of Reshma Merin Thomas: software engineering and machine learning.">
+<style>
+:root{--bg:#fbfcff;--card:#fff;--ink:#14182b;--soft:#4c546b;--line:#e3e7f2;--accent:#4f46e5;--tint:#eeedfd;--on:#fff}
+:root[data-theme=dark]{--bg:#111527;--card:#1a2036;--ink:#eef0fa;--soft:#b6bdd6;--line:#2d3553;--accent:#a5b4fc;--tint:#262d4d;--on:#111527}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{width:min(960px,100% - 40px);margin:0 auto}
+a{color:var(--accent)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:14px 0}
+nav a{text-decoration:none;color:var(--soft);font-weight:600;font-size:.93rem}
+nav .name{margin-right:auto;color:var(--ink);font-weight:800}
+button{font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 12px}
+section{padding:56px 0 8px;scroll-margin-top:56px}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;letter-spacing:-.03em;margin:10px 0 14px}
+h2{font-size:1.6rem;margin-bottom:22px}
+h3{font-size:1.08rem;line-height:1.35;margin-bottom:6px}
+p{color:var(--soft)}
+.hello{font:700 .95rem ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}
+.lede{font-size:1.15rem;max-width:58ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{padding:11px 20px;border-radius:10px;border:1px solid var(--accent);text-decoration:none;font-weight:700}
+.btn.main{background:var(--accent);color:var(--on)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card:hover{border-color:var(--accent)}
+.feature{margin-bottom:18px}
+.result{color:var(--ink);font-weight:700;margin-top:8px}
+ul,ol{list-style:none}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tags li{background:var(--tint);border-radius:6px;padding:2px 10px;font-size:.8rem;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:14px;font:600 .8rem ui-monospace,Menlo,Consolas,monospace}
+.flow li{display:flex;align-items:center}
+.flow li{white-space:nowrap}
+.flow li:not(:last-child)::after{content:"\2192";margin:0 8px;color:var(--accent)}
+.flow li{color:var(--soft)}
+.src{display:inline-block;margin-top:14px;font-weight:700;text-decoration:none}
+.jobs>li{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.date{font-size:.85rem;font-weight:700;color:var(--soft)}
+.org{color:var(--accent);font-weight:600}
+.jobs ul{list-style:disc;padding-left:18px;margin-top:8px;color:var(--soft)}
+.media{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0b1020;border-radius:10px;margin-bottom:14px}
+.feature .media{margin:16px 0 0}
+.demos{margin-bottom:18px}
+.split{display:flex;gap:24px;align-items:center;margin-bottom:18px}
+.split video{width:240px;flex:none;aspect-ratio:1168/2400;border-radius:14px;background:#0b1020}
+@media(max-width:620px){.split{flex-direction:column;align-items:flex-start}.split video{width:100%;max-width:280px;align-self:center}}
+footer{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:620px){header{position:static}.jobs>li{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Primary">
+<a class="name" href="#top">Reshma Merin Thomas</a>
+<a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a>
+<button type="button" id="theme">Dark mode</button>
+</nav></header>
+<main class="wrap" id="top">
+<section>
+<p class="hello">Hi, my name is</p>
+<h1>Reshma. I build software with machine learning inside.</h1>
+<p class="lede">I'm a computer science master's student at Sacramento State, working across LLM applications, computer vision and full-stack development.</p>
+<div class="actions">
+<a class="btn main" href="#projects">See my work</a>
+<a class="btn" href="assets/Reshma_Merin_Thomas_s_CV.pdf">Resume</a>
+<a class="btn" href="https://github.com/reshma-merin">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/reshma-merin-thomas/">LinkedIn</a>
+<a class="btn" href="https://huggingface.co/reshma-merin-thomas">Hugging Face</a>
+</div>
+</section>
+<section id="education"><h2>Education</h2><div class="grid">
+<div class="card"><h3>M.S. in Computer Science</h3><p>Sacramento State, Aug 2024 - Dec 2026</p></div>
+<div class="card"><h3>B.Tech in Computer Science and Engineering</h3><p>SRM Institute, Big Data Analytics, Jul 2020 - Jun 2024</p></div>
+</div></section>
+<section id="experience"><h2>Experience</h2><ul class="jobs">
+<li><span class="date">Dec 2025 - Sept 2026</span><div><h3>Full Stack Engineer, Student Assistant</h3><p class="org">Caltrans, Division of Construction</p><ul><li>Shipped the first phase of a .NET rewrite of a legacy PHP system used by 2,500+ employees.</li><li>Validated new .NET 7/React features against end users' workflows in weekly Scrum.</li><li>Independently maintained a daily data pipeline covering about 950 construction contracts.</li></ul></div></li>
+<li><span class="date">Aug 2025 - Present</span><div><h3>Data Analyst / HCI Specialist</h3><p class="org">Information Resources and Technology, Sacramento State</p><ul><li>Remediate course content and PDFs to WCAG standards.</li><li>Rebuilt an accessibility dashboard in Tableau.</li></ul></div></li>
+<li><span class="date">Jan 2024 - Mar 2024</span><div><h3>Project Trainee</h3><p class="org">Center for AI and Robotics, DRDO</p><ul><li>Researched Neural Radiance Fields and benchmarked a team-developed CUDA kernel.</li></ul></div></li>
+</ul></section>
+<section id="projects"><h2>Projects</h2>
+<article class="card feature"><h3>THOMAS-VLM</h3><p>A multimodal model that captions wildfire satellite scenes, built on my own pretrained vision encoder.</p><p class="result">91% cloud-cover agreement with Claude-generated labels on 400 test tiles (65% majority-class baseline).</p><ol class="flow" aria-label="Pipeline"><li>Satellite tile</li><li>ViT encoder</li><li>MLP projector</li><li>Qwen2.5</li><li>Caption</li></ol><ul class="tags"><li>PyTorch</li><li>Transformers</li><li>LoRA</li><li>CUDA</li></ul></article>
+<article class="card feature"><h3>Attribute Mapping Engine</h3><p>Client project for Quipt. Maps product specifications to eBay and Amazon schemas and was named Best Project among 8 course teams.</p><p class="result">Reviewer corrections raised mapped attributes from 68 to 84.</p><ol class="flow" aria-label="Pipeline"><li>Spec file</li><li>Normalize</li><li>Rules and scoring</li><li>LLM fallback</li><li>Review</li></ol><ul class="tags"><li>ASP.NET Core</li><li>C#</li><li>Python</li><li>Groq API</li></ul></article>
+<article class="card feature"><h3>AHRS and On-Device Gesture Classification</h3><p>Real-time attitude and heading reference system on a microcontroller, extended with gesture classification.</p><p class="result">Quaternion sensor fusion on a deterministic sub-millisecond control loop.</p><ol class="flow" aria-label="Pipeline"><li>MPU9250 IMU</li><li>Calibration</li><li>Quaternion fusion</li><li>Orientation display</li></ol><ul class="tags"><li>C</li><li>STM32L432KC</li><li>STM32Cube.AI</li></ul><a class="src" href="https://github.com/reshma-merin/AHRS-based-Artificial-Horizon-and-Heading-Indicator-using-STM32-MPU9250">View code &rarr;</a><video class="media" controls muted playsinline preload="none" poster="assets/ahrs-poster.jpg" aria-label="AHRS demo: sensor movement updates the artificial horizon and compass"><source src="assets/ahrs-demo.mp4" type="video/mp4"></video></article>
+<article class="card split"><video controls muted playsinline preload="none" poster="assets/gesture-ar-poster.jpg" aria-label="Hand gestures controlling a 3D cube in AR"><source src="assets/gesture-ar-demo.mp4" type="video/mp4"></video><div><h3>AR Gesture Controller</h3><p>On-device hand-gesture control on iPhone, macro F1 of 0.89.</p><ul class="tags"><li>Swift</li><li>Core ML</li><li>ARKit</li><li>RealityKit</li></ul></div></article>
+<div class="grid demos">
+<article class="card"><a href="assets/football-commentary.png"><img class="media" src="assets/football-commentary.png" alt="Football system output showing tracked players, speeds and ball control" loading="lazy"></a><h3>Football Commentary System</h3><p>Real-time video-to-audio commentary that led to a WEBIST 2025 publication.</p><ul class="tags"><li>PyTorch</li><li>YOLOv8</li><li>ByteTrack</li><li>Ollama</li></ul></article>
+<article class="card"><img class="media" src="cnc-machinemind-demo.gif" alt="MachineMind predictive maintenance dashboard demo" loading="lazy"><h3>MachineMind</h3><p>Predictive maintenance for CNC milling machines.</p><ul class="tags"><li>PyTorch</li><li>scikit-learn</li><li>FastAPI</li><li>Docker</li></ul><a class="src" href="https://github.com/reshma-merin/CNC-machine">View code &rarr;</a></article>
+</div>
+<div class="grid">
+<article class="card"><h3>ViT Inference Service</h3><p>C++ serving for a wildfire classifier, validated against PyTorch.</p><ul class="tags"><li>C++</li><li>TensorRT</li><li>ONNX Runtime</li><li>Kubernetes</li></ul></article>
+<article class="card"><h3>P2P File Sharing</h3><p>Containerized file sharing with transfer events logged on a test blockchain.</p><ul class="tags"><li>Python</li><li>Flask</li><li>MySQL</li><li>Web3.py</li></ul></article>
+</div></section>
+<section id="research"><h2>Research</h2><ul class="jobs">
+<li><span class="date">Aug 2025 - Dec 2026</span><div><h3>Graduate Researcher, Machine Learning</h3><p class="org">Sacramento State</p><ul><li>Pretrained a ViT-Small on about 1M Sentinel-2 tiles, reaching 95.5% linear-probe accuracy on 86K held-out images.</li></ul></div></li>
+</ul>
+<div class="card"><h3>WEBIST 2025 publication</h3><p>One-Shot Learning, Video-to-Audio Commentary System for Football and/or Soccer Games.</p><a class="src" href="https://doi.org/10.5220/0013692000003985">Read the paper &rarr;</a></div>
+</section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>C#</li><li>C/C++</li><li>SQL</li><li>JavaScript</li><li>PowerShell</li></ul></div>
+<div class="card"><h3>AI and ML</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Hugging Face</li><li>LoRA</li><li>LLM integration</li><li>Vision Transformers</li></ul></div>
+<div class="card"><h3>Web and Data</h3><ul class="tags"><li>ASP.NET Core</li><li>React</li><li>REST APIs</li><li>Oracle SQL</li><li>MySQL</li></ul></div>
+<div class="card"><h3>Tools</h3><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Git</li><li>Linux</li></ul></div>
+</div></section>
+<div class="actions"><a class="btn main" href="mailto:merinthomas.jb@gmail.com">Email me</a></div>
+</main>
+<footer><div class="wrap">Reshma Merin Thomas</div></footer>
+<script>
+const b=document.getElementById("theme"),r=document.documentElement;
+function set(t){r.dataset.theme=t;b.textContent=t==="dark"?"Light mode":"Dark mode";}
+try{set(localStorage.getItem("theme")||"light");}catch(e){set("light");}
+b.addEventListener("click",()=>{const t=r.dataset.theme==="dark"?"light":"dark";set(t);try{localStorage.setItem("theme",t);}catch(e){}});
+</script>
+</body>
+</html>
